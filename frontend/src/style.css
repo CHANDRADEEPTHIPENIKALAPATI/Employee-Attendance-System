@@ -1,0 +1,90 @@
+/* GLOBAL COLORS */
+body {
+  background: #f5f7fa;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Roboto, sans-serif;
+  color: #1f2d3d;
+}
+
+/* CONTAINER */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 450px;
+  margin: auto;
+}
+
+/* TITLES */
+.title {
+  text-align: center;
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+/* INPUTS */
+input, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  color: white;
+  margin-top: 10px;
+}
+
+/* BUTTON COLORS */
+.btn-primary {
+  background: #4a90e2;
+}
+
+.btn-secondary {
+  background: #50c878;
+}
+
+.btn-danger {
+  background: #ff6f61;
+}
+
+/* DASHBOARD HEADERS */
+.section-title {
+  font-size: 22px;
+  color: #4a90e2;
+  margin-bottom: 10px;
+  margin-top: 25px;
+}
+
+.table-container {
+  margin-top: 20px;
+  overflow-x: auto;
+}
+
+/* TABLE STYLE */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+table th {
+  background: #4a90e2;
+  color: white;
+  padding: 10px;
+}
+
+table td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+}
